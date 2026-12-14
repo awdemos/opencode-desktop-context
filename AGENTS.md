@@ -89,3 +89,7 @@ dagger call -m ./ publish
 ## License
 
 MIT. See `LICENSE`.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
